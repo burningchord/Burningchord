@@ -21,3 +21,12 @@ The site is a creative illustrated companion, not a Bible translation; quotes ar
 
 ## Artist symbol
 The supplied Flamebound Lyre artwork is retained unchanged in assets/burning-chord-symbol.webp. It is used in the shared header, artist section, and favicon.
+
+## Version 2.1 — illustrated Vol. I
+
+- All 15 song entries have square artwork, including Grace Upon Grace as a non-narrative bonus reflection.
+- All 14 biblical story songs have four-scene panoramic art, four supporting captions, and creative interpretation notes.
+- Existing images and stable page URLs retained. Three new song pages: Five Little Stones, Delilah’s Haircut, and Take My Coat, Not My Dreams.
+- The homepage highlights four panoramas; the Vol. I collection lists all 14.
+- New artwork is web-optimised WebP. Original generated PNGs are retained separately from this website package.
+- Tracks retain working titles where not yet finalised; Vol. I is still in development. No streaming or release links were invented.

@@ -1,27 +1,32 @@
 [
   {
     "id": "fair-among-women",
-    "title": "Fair Among Women",
-    "title_note": "Working title from earlier songwriting; final title to be confirmed.",
-    "subtitle": "A love song from Solomon's garden",
+    "title": "Oh, Solomon!",
+    "subtitle": "Ancient compliments and modern dating advice",
     "testament": "Old Testament",
     "theme": "Love",
-    "scripture": "Song of Solomon 1",
+    "scripture": "Song of Solomon 1–8",
     "quote": "Behold, you are beautiful, my love.",
     "verse": "Song of Solomon 1:15 (excerpt)",
     "chapters": [
-      "SNG01"
+      "SNG01",
+      "SNG02",
+      "SNG04",
+      "SNG05",
+      "SNG06",
+      "SNG07",
+      "SNG08"
     ],
-    "story": "The Song of Solomon opens with poetic exchanges between lovers. Its imagery draws on fragrance, vineyards, jewels and the beauty of the beloved.",
-    "meaning": "Love, delight, mutual admiration and the beauty of affection.",
-    "interpretation": "The idea of a date is a playful modern framing of ancient love poetry, not an episode narrated in Scripture.",
-    "art": "Flowers, vines and pigment flow together into the silhouettes of two lovers.",
+    "story": "The Song of Solomon is a collection of poetic exchanges between lovers. It celebrates affection through striking imagery: teeth like sheep, hair like goats, breasts like twin fawns, gardens, vineyards and the beauty of ancient cities.",
+    "meaning": "The joy of affection, mutual admiration and the enduring power of love.",
+    "interpretation": "The song imagines a modern suitor using ancient love poetry on a disastrous date. The panorama illustrates the biblical poetic imagery rather than the fictional date. Some descriptions are exchanged between the lovers; they are not all spoken by Solomon.",
+    "art": "Lovers and flowing hair transform into goats, sheep, doves, gazelles, flowers and pomegranates.",
     "color": "#a84c67",
     "beats": [
-      "The beloved expresses longing.",
-      "The lovers seek one another.",
-      "Poetic images celebrate beauty.",
-      "The exchange returns to mutual delight."
+      "The lovers exchange affection.",
+      "Sheep and goats evoke beauty through pastoral metaphors.",
+      "Gazelles, wheat, fruit and architecture embody poetic comparisons.",
+      "The lovers return to mutual delight."
     ],
     "characters": [
       "Solomon",
@@ -29,40 +34,10 @@
     ],
     "book": "Song of Solomon",
     "bible_order": 401,
-    "album": "biblical-proportions-part-i"
-  },
-  {
-    "id": "lets-build-a-boat",
-    "title": "Let's Build a Boat",
-    "subtitle": "Noah and the flood",
-    "testament": "Old Testament",
-    "theme": "Faith",
-    "scripture": "Genesis 6–9",
-    "quote": "But Noah found favor in the LORD’s eyes.",
-    "verse": "Genesis 6:8",
-    "chapters": [
-      "GEN06",
-      "GEN07",
-      "GEN08",
-      "GEN09"
-    ],
-    "story": "In a violent and corrupt world, God instructs Noah to build an ark. Noah obeys, bringing his family and animals aboard. After the flood, the waters recede and God establishes a covenant, signified by the rainbow.",
-    "meaning": "Obedience, judgement, preservation and covenant hope.",
-    "interpretation": "The musical construction-project framing is playful; the flood itself is a serious account of judgement and preservation.",
-    "art": "Blue floodwater transforms into the curved hull of the ark.",
-    "color": "#267c82",
-    "beats": [
-      "God instructs Noah to build.",
-      "Noah and the animals enter the ark.",
-      "The floodwaters recede.",
-      "The rainbow marks the covenant."
-    ],
-    "characters": [
-      "Noah"
-    ],
-    "book": "Genesis",
-    "bible_order": 106,
-    "album": "biblical-proportions-part-i"
+    "album": "biblical-proportions-part-i",
+    "image": "solomon.webp",
+    "narrative_image": "solomon-narrative.webp",
+    "narrative_alt": "Lovers celebrate affection; hair and teeth evoke goats and sheep; pomegranates, gazelles, wheat and a tower illustrate poetic comparisons; the lovers share delight."
   },
   {
     "id": "a-heart-of-stone",
@@ -99,40 +74,81 @@
     ],
     "book": "Exodus",
     "bible_order": 207,
-    "album": "biblical-proportions-part-i"
+    "album": "biblical-proportions-part-i",
+    "image": "plagues.webp",
+    "narrative_image": "plagues-narrative.webp",
+    "narrative_alt": "Moses and Aaron confront Pharaoh; the Nile turns red and frogs appear; locusts and darkness sweep Egypt; the Passover and Exodus."
   },
   {
-    "id": "grace-upon-grace",
-    "title": "Grace Upon Grace",
-    "subtitle": "A new interpretation of the earlier release",
-    "testament": "New Testament",
-    "theme": "Redemption",
-    "scripture": "John 1:14–17",
-    "quote": "From his fullness we all received grace upon grace.",
-    "verse": "John 1:16",
+    "id": "lets-build-a-boat",
+    "title": "Let's Build a Boat",
+    "subtitle": "Noah and the flood",
+    "testament": "Old Testament",
+    "theme": "Faith",
+    "scripture": "Genesis 6–9",
+    "quote": "But Noah found favor in the LORD’s eyes.",
+    "verse": "Genesis 6:8",
     "chapters": [
-      "JHN01"
+      "GEN06",
+      "GEN07",
+      "GEN08",
+      "GEN09"
     ],
-    "story": "John's opening identifies Jesus as the Word made flesh, full of grace and truth. The passage connects the revelation of God through Christ with the gift of grace.",
-    "meaning": "Redemption, forgiveness, mercy and the movement from shame to hope.",
-    "interpretation": "The remix is a fresh musical treatment of an existing Burning Chord song. The artwork is symbolic rather than a single historical event.",
-    "art": "Dark ink dissolves into radiant gold and flowing color.",
-    "color": "#ab7b29",
-    "youtube": "https://www.youtube.com/watch?v=EU0pS80L1uU",
-    "youtube_label": "Hear the original release",
+    "story": "In a violent and corrupt world, God instructs Noah to build an ark. Noah obeys, bringing his family and animals aboard. After the flood, the waters recede and God establishes a covenant, signified by the rainbow.",
+    "meaning": "Obedience, judgement, preservation and covenant hope.",
+    "interpretation": "The musical construction-project framing is playful; the flood itself is a serious account of judgement and preservation.",
+    "art": "The ark’s woodgrain flows into floodwater, animal pairs, a dove and a rainbow.",
+    "color": "#267c82",
     "beats": [
-      "Darkness is met by light.",
-      "The Word becomes flesh.",
-      "Grace and truth come through Christ.",
-      "The image opens into renewed hope."
+      "Noah and his family build the ark.",
+      "Animals and Noah’s family enter.",
+      "The ark rides the floodwaters.",
+      "The dove and rainbow express renewed hope and covenant."
     ],
     "characters": [
-      "Jesus",
-      "John the Baptist"
+      "Noah"
     ],
-    "book": "John",
-    "bible_order": 901,
-    "album": "biblical-proportions-part-i"
+    "book": "Genesis",
+    "bible_order": 106,
+    "album": "biblical-proportions-part-i",
+    "image": "noah.webp",
+    "narrative_image": "noah-narrative.webp",
+    "narrative_alt": "Noah builds an ark; animals enter; the vessel floats on the flood; Noah receives the signs of renewed hope."
+  },
+  {
+    "id": "five-little-stones",
+    "title": "Five Little Stones",
+    "subtitle": "David and Goliath",
+    "testament": "Old Testament",
+    "theme": "Faith",
+    "scripture": "1 Samuel 17",
+    "quote": "The battle is the LORD’s",
+    "verse": "1 Samuel 17:47 (excerpt)",
+    "chapters": [
+      "1SA17"
+    ],
+    "story": "David, a young shepherd, hears Goliath challenge Israel. Trusting God, he takes five smooth stones from a stream and faces the giant with a sling. One stone strikes Goliath, and David prevails.",
+    "meaning": "Courage, faith, and trusting God rather than outward strength.",
+    "interpretation": "The five stones in the signature artwork are a symbolic visual motif; David selected five stones but struck Goliath with one. The imagery is non-graphic.",
+    "art": "Five smooth stones arc through gold ink toward the dissolving silhouette of Goliath.",
+    "color": "#9b712f",
+    "beats": [
+      "David hears Goliath’s challenge.",
+      "David selects five smooth stones.",
+      "David faces Goliath with a sling.",
+      "Goliath falls and Israel prevails."
+    ],
+    "characters": [
+      "David",
+      "Goliath",
+      "Saul"
+    ],
+    "book": "1 Samuel",
+    "bible_order": 317,
+    "album": "biblical-proportions-part-i",
+    "image": "david.webp",
+    "narrative_image": "david-narrative.webp",
+    "narrative_alt": "David hears Goliath’s challenge, gathers stones, confronts the giant and celebrates victory."
   },
   {
     "id": "shinar-shuffle",
@@ -163,7 +179,9 @@
     ],
     "book": "Genesis",
     "bible_order": 111,
-    "album": "biblical-proportions-part-i"
+    "album": "biblical-proportions-part-i",
+    "narrative_image": "babel-narrative.webp",
+    "narrative_alt": "People settle in Shinar, build a tower, experience confused speech and scatter."
   },
   {
     "id": "cana-afterparty",
@@ -229,7 +247,10 @@
     ],
     "book": "Matthew",
     "bible_order": 827,
-    "album": "biblical-proportions-part-i"
+    "album": "biblical-proportions-part-i",
+    "image": "golgotha.webp",
+    "narrative_image": "golgotha-narrative.webp",
+    "narrative_alt": "The crucifixion, burial, women discovering the empty tomb and the joyful proclamation of resurrection."
   },
   {
     "id": "seven-times-hotter",
@@ -262,7 +283,10 @@
     ],
     "book": "Daniel",
     "bible_order": 603,
-    "album": "biblical-proportions-part-i"
+    "album": "biblical-proportions-part-i",
+    "image": "furnace.webp",
+    "narrative_image": "furnace-narrative.webp",
+    "narrative_alt": "A golden statue, three men refusing to bow, four figures within the flames, and the three emerging unharmed."
   },
   {
     "id": "lions-breakfast",
@@ -293,7 +317,10 @@
     ],
     "book": "Daniel",
     "bible_order": 606,
-    "album": "biblical-proportions-part-i"
+    "album": "biblical-proportions-part-i",
+    "image": "lions.webp",
+    "narrative_image": "lions-narrative.webp",
+    "narrative_alt": "King Darius signs the decree, Daniel prays, the lions remain peaceful, and the king discovers Daniel alive."
   },
   {
     "id": "trumpet-at-the-gate",
@@ -325,7 +352,89 @@
     ],
     "book": "Joshua",
     "bible_order": 306,
-    "album": "biblical-proportions-part-i"
+    "album": "biblical-proportions-part-i",
+    "narrative_image": "jericho-narrative.webp",
+    "narrative_alt": "The fortified city, the procession around the walls, the horns sounding and Rahab’s household safe."
+  },
+  {
+    "id": "delilahs-haircut",
+    "title": "Delilah’s Haircut",
+    "subtitle": "Samson and Delilah",
+    "testament": "Old Testament",
+    "theme": "Consequences",
+    "scripture": "Judges 16",
+    "quote": "Please remember me",
+    "verse": "Judges 16:28 (excerpt)",
+    "chapters": [
+      "JDG16"
+    ],
+    "story": "The Philistine rulers persuade Delilah to discover the source of Samson’s strength. After Samson reveals his secret, she calls a man to shave his locks while he sleeps. He is captured and later prays for strength before pulling down the temple’s pillars.",
+    "meaning": "Betrayal, consequences, weakness and a final appeal to God.",
+    "interpretation": "The title and shears are artistic shorthand for Delilah’s betrayal. Judges 16:19 states that she called a man to shave Samson’s seven locks; the panorama depicts Delilah holding the shears as a symbolic creative liberty. The ending is tragic, not a simple celebration.",
+    "art": "Samson’s dark locks transform into sweeping violet ink and fractured temple columns.",
+    "color": "#78516d",
+    "beats": [
+      "Delilah seeks the secret of Samson’s strength.",
+      "Samson’s locks are cut while he sleeps.",
+      "Samson is captured and imprisoned.",
+      "Samson prays and brings down the temple pillars."
+    ],
+    "characters": [
+      "Samson",
+      "Delilah",
+      "Philistines"
+    ],
+    "book": "Judges",
+    "bible_order": 316,
+    "album": "biblical-proportions-part-i",
+    "image": "samson.webp",
+    "narrative_image": "samson-narrative.webp",
+    "narrative_alt": "Samson confides in Delilah, loses his locks, grinds grain in prison and stands between the temple pillars."
+  },
+  {
+    "id": "take-my-coat-not-my-dreams",
+    "title": "Take My Coat, Not My Dreams",
+    "subtitle": "Joseph and his coat",
+    "testament": "Old Testament",
+    "theme": "Hope",
+    "scripture": "Genesis 37–50",
+    "quote": "God meant it for good",
+    "verse": "Genesis 50:20 (excerpt)",
+    "chapters": [
+      "GEN37",
+      "GEN39",
+      "GEN40",
+      "GEN41",
+      "GEN42",
+      "GEN43",
+      "GEN44",
+      "GEN45",
+      "GEN46",
+      "GEN50"
+    ],
+    "story": "Joseph receives a distinctive coat from his father Jacob and has dreams that provoke his brothers’ jealousy. They sell him, and he is taken to Egypt. After hardship and imprisonment, Joseph interprets Pharaoh’s dreams, becomes a leader, and helps preserve lives during famine. He later reconciles with his family.",
+    "meaning": "Perseverance, providence, forgiveness and hope in hardship.",
+    "interpretation": "The multicoloured coat follows a familiar traditional rendering; translations vary on its exact design. The dreams and reconciliation are visualised through symbolic ribbons, stars and grain.",
+    "art": "A vivid coat unravels into ribbons, stars, grain and the reconciliation of Joseph’s family.",
+    "color": "#8055a2",
+    "beats": [
+      "Joseph receives his coat and dreams of the future.",
+      "His brothers betray him and he is taken to Egypt.",
+      "Joseph interprets Pharaoh’s dreams and prepares for famine.",
+      "Joseph forgives his brothers and reunites with his family."
+    ],
+    "characters": [
+      "Joseph",
+      "Jacob",
+      "Pharaoh",
+      "Joseph’s brothers"
+    ],
+    "book": "Genesis",
+    "bible_order": 137,
+    "album": "biblical-proportions-part-i",
+    "image": "joseph.webp",
+    "narrative_image": "joseph-narrative.webp",
+    "narrative_alt": "Joseph dreams in his distinctive coat, is betrayed, interprets Pharaoh’s dreams and reunites with his family."
   },
   {
     "id": "joppa-detour",
@@ -366,7 +475,7 @@
   },
   {
     "id": "dry-bones-dancing",
-    "title": "Dry Bones Dancing",
+    "title": "Bones Arise!",
     "subtitle": "Ezekiel's valley of dry bones",
     "testament": "Old Testament",
     "theme": "Restoration",
@@ -382,7 +491,6 @@
     "art": "Scattered bones assemble into living people through golden and teal pigment.",
     "image": "dry-bones.webp",
     "color": "#a88132",
-    "concept": true,
     "beats": [
       "Ezekiel sees the valley.",
       "The bones come together.",
@@ -394,6 +502,43 @@
     ],
     "book": "Ezekiel",
     "bible_order": 537,
-    "album": "sketchbook"
+    "album": "biblical-proportions-part-i",
+    "narrative_image": "bones-narrative.webp",
+    "narrative_alt": "Ezekiel sees scattered bones, skeletons assemble, breath brings life, and restored people face the dawn."
+  },
+  {
+    "id": "grace-upon-grace",
+    "title": "Grace Upon Grace",
+    "subtitle": "Bonus reflection on grace and redemption",
+    "testament": "New Testament",
+    "theme": "Redemption",
+    "scripture": "John 1:14–17",
+    "quote": "From his fullness we all received grace upon grace.",
+    "verse": "John 1:16",
+    "chapters": [
+      "JHN01"
+    ],
+    "story": "John's opening identifies Jesus as the Word made flesh, full of grace and truth. The passage connects the revelation of God through Christ with the gift of grace.",
+    "meaning": "Redemption, forgiveness, mercy and the movement from shame to hope.",
+    "interpretation": "The remix is a fresh musical treatment of an existing Burning Chord song. The artwork is symbolic rather than a single historical event.",
+    "art": "Dark ink dissolves into a golden cross and open hands.",
+    "color": "#ab7b29",
+    "youtube": "https://www.youtube.com/watch?v=EU0pS80L1uU",
+    "youtube_label": "Hear the original release",
+    "beats": [
+      "Darkness is met by light.",
+      "The Word becomes flesh.",
+      "Grace and truth come through Christ.",
+      "The image opens into renewed hope."
+    ],
+    "characters": [
+      "Jesus",
+      "John the Baptist"
+    ],
+    "book": "John",
+    "bible_order": 901,
+    "album": "biblical-proportions-part-i",
+    "image": "grace.webp",
+    "bonus": true
   }
 ]

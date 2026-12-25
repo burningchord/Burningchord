@@ -1,8 +1,8 @@
 [
   {
     "id": "biblical-proportions-part-i",
-    "title": "Biblical Proportions — Part I",
-    "short": "Part I",
+    "title": "Biblical Proportions — Vol. I",
+    "short": "Vol. I",
     "subtitle": "Epic stories & miracles",
     "status": "In development",
     "cover": "jonah.webp",
@@ -10,16 +10,16 @@
   },
   {
     "id": "biblical-proportions-part-ii",
-    "title": "Biblical Proportions — Part II",
-    "short": "Part II",
+    "title": "Biblical Proportions — Vol. II",
+    "short": "Vol. II",
     "subtitle": "Women of the Bible",
     "status": "Planned",
     "accent": "#a84c67"
   },
   {
     "id": "biblical-proportions-part-iii",
-    "title": "Biblical Proportions — Part III",
-    "short": "Part III",
+    "title": "Biblical Proportions — Vol. III",
+    "short": "Vol. III",
     "subtitle": "The other side of the story",
     "status": "Planned",
     "accent": "#ae7932"
