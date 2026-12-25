@@ -1,0 +1,44 @@
+[
+  {
+    "id": "biblical-proportions-part-i",
+    "title": "Biblical Proportions — Part I",
+    "short": "Part I",
+    "subtitle": "Epic stories & miracles",
+    "status": "In development",
+    "cover": "jonah.webp",
+    "accent": "#267c82"
+  },
+  {
+    "id": "biblical-proportions-part-ii",
+    "title": "Biblical Proportions — Part II",
+    "short": "Part II",
+    "subtitle": "Women of the Bible",
+    "status": "Planned",
+    "accent": "#a84c67"
+  },
+  {
+    "id": "biblical-proportions-part-iii",
+    "title": "Biblical Proportions — Part III",
+    "short": "Part III",
+    "subtitle": "The other side of the story",
+    "status": "Planned",
+    "accent": "#ae7932"
+  },
+  {
+    "id": "worship-devotion",
+    "title": "Worship & Devotion",
+    "short": "Worship & Devotion",
+    "subtitle": "Existing music",
+    "status": "Music collection",
+    "accent": "#78485e"
+  },
+  {
+    "id": "sketchbook",
+    "title": "The Sketchbook",
+    "short": "Sketchbook",
+    "subtitle": "Song concepts",
+    "status": "In development",
+    "accent": "#658576",
+    "cover": "dry-bones.webp"
+  }
+]

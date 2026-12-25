@@ -22,7 +22,14 @@
       "The lovers seek one another.",
       "Poetic images celebrate beauty.",
       "The exchange returns to mutual delight."
-    ]
+    ],
+    "characters": [
+      "Solomon",
+      "Beloved"
+    ],
+    "book": "Song of Solomon",
+    "bible_order": 401,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "lets-build-a-boat",
@@ -49,7 +56,13 @@
       "Noah and the animals enter the ark.",
       "The floodwaters recede.",
       "The rainbow marks the covenant."
-    ]
+    ],
+    "characters": [
+      "Noah"
+    ],
+    "book": "Genesis",
+    "bible_order": 106,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "a-heart-of-stone",
@@ -78,7 +91,15 @@
       "Pharaoh refuses to release Israel.",
       "The plagues demonstrate God's power.",
       "The Passover precedes the departure."
-    ]
+    ],
+    "characters": [
+      "Moses",
+      "Pharaoh",
+      "Aaron"
+    ],
+    "book": "Exodus",
+    "bible_order": 207,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "grace-upon-grace",
@@ -104,7 +125,14 @@
       "The Word becomes flesh.",
       "Grace and truth come through Christ.",
       "The image opens into renewed hope."
-    ]
+    ],
+    "characters": [
+      "Jesus",
+      "John the Baptist"
+    ],
+    "book": "John",
+    "bible_order": 901,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "shinar-shuffle",
@@ -122,14 +150,20 @@
     "meaning": "Human ambition, humility and the limits of self-glorification.",
     "interpretation": "The shuffle is a playful musical framing. The tower dissolving into marks symbolises language confusion; the marks are not presented as authentic ancient scripts.",
     "art": "Architecture dissolves into flowing abstract marks and scattered color.",
-    "image": "babel.png",
+    "image": "babel.webp",
     "color": "#b15e32",
     "beats": [
       "People gather in Shinar.",
       "They build a city and a tower.",
       "Their language is confused.",
       "The builders scatter and construction stops."
-    ]
+    ],
+    "characters": [
+      "People of Babel"
+    ],
+    "book": "Genesis",
+    "bible_order": 111,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "cana-afterparty",
@@ -147,7 +181,7 @@
     "meaning": "Trust, obedience, generosity and the revelation of Christ.",
     "interpretation": "The afterparty title and the flowing blue-to-burgundy transformation are artistic interpretations. Scripture does not specify the visual instant at which the water changed.",
     "art": "Cobalt water flows through black ink ribbons into burgundy wine.",
-    "image": "cana.png",
+    "image": "cana.webp",
     "color": "#a12155",
     "beats": [
       "A wedding celebration begins.",
@@ -155,8 +189,16 @@
       "The servants fill the water pots.",
       "The master of the feast tastes the wine."
     ],
-    "narrative_image": "cana-narrative.png",
-    "narrative_alt": "The wedding at Cana, the shortage of wine, servants filling jars, and the guests celebrating the miracle."
+    "narrative_image": "cana-narrative.webp",
+    "narrative_alt": "The wedding at Cana, the shortage of wine, servants filling jars, and the guests celebrating the miracle.",
+    "characters": [
+      "Jesus",
+      "Mary",
+      "Servants"
+    ],
+    "book": "John",
+    "bible_order": 902,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "golgotha",
@@ -181,7 +223,13 @@
       "He is laid in a tomb.",
       "The women find the tomb opened.",
       "The resurrection is announced."
-    ]
+    ],
+    "characters": [
+      "Jesus"
+    ],
+    "book": "Matthew",
+    "bible_order": 827,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "seven-times-hotter",
@@ -205,7 +253,16 @@
       "Three men refuse.",
       "A fourth figure appears in the furnace.",
       "The three emerge unharmed."
-    ]
+    ],
+    "characters": [
+      "Shadrach",
+      "Meshach",
+      "Abednego",
+      "Nebuchadnezzar"
+    ],
+    "book": "Daniel",
+    "bible_order": 603,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "lions-breakfast",
@@ -229,7 +286,14 @@
       "Daniel remains faithful.",
       "He is placed in the lions' den.",
       "Daniel is found alive the next morning."
-    ]
+    ],
+    "characters": [
+      "Daniel",
+      "Darius"
+    ],
+    "book": "Daniel",
+    "bible_order": 606,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "trumpet-at-the-gate",
@@ -247,14 +311,21 @@
     "meaning": "Obedience, trust and God's deliverance, alongside the gravity of the conquest narrative.",
     "interpretation": "Sound becoming cracks is a visual metaphor, not an explanation of the mechanics of the miracle. The celebratory framing does not erase the passage's difficult events.",
     "art": "Golden sound waves transform into dark fractures through the walls.",
-    "image": "jericho.png",
+    "image": "jericho.webp",
     "color": "#b66a2c",
     "beats": [
       "Jericho is shut up.",
       "Israel marches around the city.",
       "Trumpets sound and the people shout.",
       "The walls fall; Rahab's household is spared."
-    ]
+    ],
+    "characters": [
+      "Joshua",
+      "Israelites"
+    ],
+    "book": "Joshua",
+    "bible_order": 306,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "joppa-detour",
@@ -275,7 +346,7 @@
     "meaning": "Obedience, repentance, compassion and the challenge of mercy toward others.",
     "interpretation": "The enormous fish emerges from painted waves as a visual metaphor. Scripture describes a great fish, without identifying its species.",
     "art": "The ocean's flowing forms become the great fish itself.",
-    "image": "jonah.png",
+    "image": "jonah.webp",
     "color": "#237c83",
     "beats": [
       "Jonah takes a detour from God's call.",
@@ -283,8 +354,15 @@
       "God appoints a great fish; Jonah prays.",
       "Nineveh repents, and God challenges Jonah to understand mercy."
     ],
-    "narrative_image": "jonah-narrative.png",
-    "narrative_alt": "Jonah departs Joppa, enters the storm, prays inside the great fish and preaches at Nineveh."
+    "narrative_image": "jonah-narrative.webp",
+    "narrative_alt": "Jonah departs Joppa, enters the storm, prays inside the great fish and preaches at Nineveh.",
+    "characters": [
+      "Jonah",
+      "People of Nineveh"
+    ],
+    "book": "Jonah",
+    "bible_order": 701,
+    "album": "biblical-proportions-part-i"
   },
   {
     "id": "dry-bones-dancing",
@@ -302,7 +380,7 @@
     "meaning": "The promised restoration of Israel and the wider Christian resonance of renewed hope.",
     "interpretation": "Dancing is a creative celebration of life returning, not an action described in the vision.",
     "art": "Scattered bones assemble into living people through golden and teal pigment.",
-    "image": "dry-bones.png",
+    "image": "dry-bones.webp",
     "color": "#a88132",
     "concept": true,
     "beats": [
@@ -310,6 +388,12 @@
       "The bones come together.",
       "The breath enters them.",
       "God explains the promise of restoration."
-    ]
+    ],
+    "characters": [
+      "Ezekiel"
+    ],
+    "book": "Ezekiel",
+    "bible_order": 537,
+    "album": "sketchbook"
   }
 ]
